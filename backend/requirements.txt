@@ -1,0 +1,13 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-JWT-Extended
+Flask-CORS
+python-dotenv
+PyMySQL
+torch
+torchvision
+opencv-python
+Werkzeug
+hyperlpr3
+openpyxl
